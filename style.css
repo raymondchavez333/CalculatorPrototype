@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.frame {
+    width: 300px;
+    height: 600px;
+    border-style: solid ;
+    border-color: black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.display {
+    width: 240px;
+    height: 200px;
+    border-style: solid;
+    border-color: black;
+    display: flex;
+    align-items: end;
+    justify-content: right;
+}
+
+/* .buttons {
+    width: 240px;
+    height: 300px;
+    border-style: solid;
+    border-color: black;
+} */
+
+ul {
+    width: 240px;
+    height: 300px;
+    border-style: solid;
+    border-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+li {
+    width: 50px;
+    height: auto;
+    border-style: solid;
+    border-color: black;
+    flex-grow: 1;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.input {
+    font-size: 30px;
+    font-weight: bold;
+}
